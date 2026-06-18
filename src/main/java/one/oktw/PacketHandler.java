@@ -30,7 +30,9 @@ class PacketHandler {
         PacketSender ignored
     ) {
         if (!understood) {
-            handler.disconnect(Text.of(config.getAbortedMessage()));
+            if (!config.getAllowDirectConnections()) {
+                handler.disconnect(Text.of(config.getAbortedMessage()));
+            }
             return;
         }
 
