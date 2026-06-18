@@ -1,4 +1,4 @@
-# FabricProxy-Lite
+# FabricProxy-Lite 2.11.1 (Direct Connections)
 
 *This is a custom version of the [2.11.0 release](https://github.com/OKTW-Network/FabricProxy-Lite/releases/tag/v2.11.0) that adds the ability to directly join the server without Velocity.*
 
